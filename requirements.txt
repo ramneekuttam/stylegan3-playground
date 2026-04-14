@@ -1,0 +1,15 @@
+# Core
+torch
+torchvision
+numpy
+scipy
+Pillow
+matplotlib
+
+# StyleGAN3 build / IO deps
+ninja
+imageio
+imageio-ffmpeg
+click
+requests
+tqdm

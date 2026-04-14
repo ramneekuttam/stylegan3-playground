@@ -1,0 +1,24 @@
+# StyleGAN3 clone (pulled at runtime)
+stylegan3/
+
+# Large model checkpoints and datasets
+checkpoints/
+data/
+*.pkl
+*.zip
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
