@@ -24,6 +24,7 @@ def main():
     disable_custom_ops()
 
     zip_path = build_dataset_zip(RAW_DIR)
+    # batch_size=3 keeps VRAM within the 16 GB on the RTX 5060 Ti used here.
     _, dataloader = make_dataloader(zip_path, resolution=256, batch_size=3)
 
     G, D, G_ema = load_trainable_networks(batch_size=3)

@@ -70,6 +70,12 @@ outputs/    generated figures
 docs/        report
 ```
 
+## Hardware
+
+All generation and fine-tuning was run on a single **NVIDIA GeForce RTX 5060 Ti
+(16 GB)**. The small batch sizes and short fine-tuning schedule in the runners
+are tuned to fit comfortably in that VRAM budget.
+
 ## Notes
 
 The custom CUDA ops from the upstream repo are disabled in `sg3_setup.py` so
